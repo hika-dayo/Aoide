@@ -457,7 +457,7 @@ std::vector<MenuItem> ConvertMusicListToMenu(std::vector<Music> & ArgMusic)//Dra
 	std::vector<MenuItem> Tmp;
 	for(int i = 0; i < ArgMusic.size(); i++)
 	{
-		std::string TmpStr = std::to_string(i) + " " + ArgMusic[i].GetTitle();
+		std::string TmpStr = std::to_string(i + 1) + " " + ArgMusic[i].GetTitle();
 		Tmp.push_back(MenuItem(TmpStr, PLAY_MUSIC, Music("", "", "", "", i + 1)));//トラック番号の場所にキュー・履歴の番号が入る
 	}
 	return Tmp;
