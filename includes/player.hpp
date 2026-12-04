@@ -25,6 +25,7 @@ class Player
 		std::string FilePath;
 		bool Error;	
 		bool Initialized;
+		float Volume;
 	public:
 		~Player();
 		Player(const char* Path);
@@ -38,6 +39,8 @@ class Player
 		int Play(void);
 		int GetAudioLength(void);//音楽ファイルの長さをミリ秒で返す
 		int GetAudioTime(void);//現在の再生位置をミリ秒で返す
+		float GetVolume(void);//ボリューム関係
+		int SetVolume(void);
 		double GetAudioPosition(void);//0.0〜1.0までに正規化された、現在の再生位置
 };
 
